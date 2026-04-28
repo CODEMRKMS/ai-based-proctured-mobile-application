@@ -1,0 +1,25 @@
+# Android Studio and Gradle
+.gradle/
+build/
+captures/
+
+# Local Android configuration
+local.properties
+
+# IDE metadata
+.idea/
+*.iml
+
+# Android signing and keystore files
+*.jks
+*.keystore
+*.pem
+
+# OS and tooling noise
+.DS_Store
+Thumbs.db
+
+# Log and temporary files
+*.log
+*.tmp
+*.bak
